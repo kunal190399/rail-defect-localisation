@@ -1,0 +1,43 @@
+{
+  "seed": 2026,
+  "track_length_m": 50000.0,
+  "test_segments": [
+    0,
+    8,
+    17
+  ],
+  "train_samples": 1360,
+  "test_samples": 240,
+  "gps_only": {
+    "mae_m": 13.032999436307842,
+    "circular_mae_m": 13.032999436307865,
+    "circular_p95_m": 26.502581257118614
+  },
+  "calibrated_image_plus_gps": {
+    "mae_m": 4.104022687879694,
+    "circular_mae_m": 4.104022687879706,
+    "circular_p95_m": 10.07370156556826
+  },
+  "learned_fusion": {
+    "mae_m": 4.228584758627339,
+    "circular_mae_m": 4.228584758627297,
+    "circular_p95_m": 10.481222972367503
+  },
+  "per_test_segment": {
+    "0": {
+      "mae_m": 3.9514756090681127,
+      "circular_mae_m": 3.951475609067984,
+      "circular_p95_m": 10.031773043093379
+    },
+    "8": {
+      "mae_m": 4.419191514862314,
+      "circular_mae_m": 4.419191514862314,
+      "circular_p95_m": 11.229143294185814
+    },
+    "17": {
+      "mae_m": 4.315087151951593,
+      "circular_mae_m": 4.315087151951593,
+      "circular_p95_m": 8.804737675921205
+    }
+  }
+}
